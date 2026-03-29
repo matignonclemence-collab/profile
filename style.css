@@ -1,0 +1,104 @@
+body {
+	background-color: #B0E4CC;
+	color: black;
+	font-family: Times;
+	font-size: 16px;
+}
+h1,h2 {
+	fontfamily : Helvetica;
+}
+h1 {
+	color: #285A48;
+	letter-spacing: 2px;
+	font-weight: 50;
+	font-size: 45px;
+
+
+}
+h2 {
+	color : #408A71;
+}
+a{ 
+	text-decoration: none;
+	color: hotpink;}
+a:hover {
+	color : deeppink;
+	font-size: 18px;
+}
+
+#cadre {
+	    background: white;
+    padding: 60px;
+    margin: 50px auto;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+    border-radius: 6px;
+}
+
+#centre {
+	margin: 0px auto;
+    width: 600px;
+}
+.img-circle {
+	width: 150px;       
+   height: 150px;      
+   object-fit: cover;
+   border-radius : 50%
+}
+.text-justify: {;
+	text-align: justify;
+}
+@media (max-width: 960px) {
+  /* For a screen < 960px, this CSS will be read */
+  .container {
+    width: 700px;
+  }
+}
+@media (max-width: 720px) {
+  /* For a screen < 720px, this CSS will be read */
+  .container {
+    width: 500px;
+  }
+}
+@media (max-width: 540px) {
+  /* For a screen < 540px, this CSS will be read */
+  .container {
+    width: 300px;
+  }
+}
+
+.card-white {
+	background-color: whitesmoke;
+	padding: 40px;
+	box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+	border-radius: 4px;
+	margin: 20px 0px;
+	text-align: center;
+
+}
+
+.btn-green {
+	background-color: deeppink;
+	color: whitesmoke;
+	padding: 15px 20px ;
+	border-radius: 4px;
+}
+.btn-green {
+	background-color: hotpink;
+	color: whitesmoke;
+
+}
+.list-inline {
+	list-style: none;
+	padding-left: 0px;
+}
+.list-inline li {
+	display: inline;
+	padding : 10px
+}
+.list-inline i {
+	font-size: 40px;
+}
+.list-inline i:hover {
+	font-size: 41px;
+
+
